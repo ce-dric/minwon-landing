@@ -1,7 +1,13 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>민원교통정리</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Dodum&family=Noto+Sans+KR:wght@400;500;700&display=swap">
 <style>
+body{margin:0}
 /* Layout: one narrow civic column, umbrella-blue accent, three audience views switched by #a #b #c */
 :root{
   --bg:#f5f7fa; --surface:#ffffff; --fg:#1c2430; --muted:#5a6676; --line:#dde3ea;
@@ -42,6 +48,8 @@ button:focus-visible,.btn:focus-visible{outline:3px solid var(--accent);outline-
 .note{font-size:13px;color:var(--muted)}
 .trust{font-size:14px;color:var(--muted);display:flex;flex-direction:column;gap:4px}
 </style>
+</head>
+<body>
 
 <div class="wrap">
   <div class="brand">민원교통정리 · 시범 운영 준비 중</div>
@@ -136,3 +144,5 @@ document.getElementById("showPrice").addEventListener("click", () => {
 window.addEventListener("hashchange", render);
 render();
 </script>
+</body>
+</html>
