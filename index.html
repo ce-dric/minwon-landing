@@ -99,7 +99,7 @@ button:focus-visible,.btn:focus-visible{outline:3px solid var(--accent);outline-
 
 <script>
 // 신청 폼 주소: 구글 폼을 만든 뒤 여기에 넣는다 (그룹별 구분을 위해 ?group= 값을 붙인다)
-const FORM_URL = "https://forms.gle/REPLACE_ME";
+const FORM_URL = "https://docs.google.com/forms/d/e/1FAIpQLSdxNJnSDwTBWKs7kcxUe9eKgkjjMLg8_sTobK0i-InTBL3udQ/viewform";
 
 const VIEWS = {
   a: {
@@ -135,7 +135,8 @@ function render(){
   document.getElementById("priceSub").textContent = v.sub;
   const cta = document.getElementById("cta");
   cta.textContent = v.cta;
-  cta.href = FORM_URL + (FORM_URL.includes("?") ? "&" : "?") + "group=" + g;
+  const who = {a:"주민", b:"민원실 콜센터 접수 담당자", c:"현장 처리 부서 담당자"}[g];
+  cta.href = FORM_URL + "?usp=pp_url&entry.420958481=" + encodeURIComponent(who);
   document.getElementById("priceBox").hidden = true;
 }
 document.getElementById("showPrice").addEventListener("click", () => {
